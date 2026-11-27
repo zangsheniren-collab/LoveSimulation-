@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080b18"><title>BLUE//HEART — 飛雷走過</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="app-shell">
+<header class="topbar"><div class="brand"><span class="brand-mark">B//H</span><div><b>BLUE//HEART</b><small>RELATIONSHIP SIMULATION / PROTOTYPE 01</small></div></div><div class="top-actions"><span id="dayLabel">DAY 01</span><button id="saveBtn" class="tiny">SAVE</button><button id="loadBtn" class="tiny">LOAD</button></div></header>
+<main>
+<section class="hero">
+ <div class="portrait-wrap"><div class="scanline"></div><img id="portrait" src="assets/走過_01.webp" alt="飛雷走過"><div class="portrait-tag">SUBJECT : HIRAI SŌKA</div><div class="portrait-glow"></div></div>
+ <div class="hero-info"><div class="eyebrow">TARGET CHARACTER / 01</div><h1>飛雷 <em>走過</em></h1><div class="subline">21 YEARS OLD　/　165 CM　/　UNAFFILIATED</div><div class="quote" id="dialogue">「……なんか用？」</div><div class="status-row"><div><small>好感度</small><b id="affection">0</b></div><div><small>信用度</small><b id="trust">0</b></div><div><small>警戒心</small><b id="guard">70</b></div><div><small>所持金</small><b id="money">¥300</b></div></div><div class="meter"><div class="meter-head"><span>RELATIONSHIP</span><span id="relationText">他人</span></div><div class="track"><i id="affBar"></i></div></div><p class="bio">合理的で冷淡、他人への興味が薄い。けれど、その態度の奥には本人にも言葉にできない孤独がある。</p></div>
+</section>
+<section class="dashboard">
+ <div class="panel"><div class="panel-title"><span>PLAYER STATUS</span><small>成長能力：未開花</small></div><div class="stats-grid" id="stats"></div><div class="growth"><div><b>成長ポイント</b><span id="points">0 pt</span></div><p>行動で経験を得て、好きな能力へ成長ポイントを振り分けよう。</p><div class="grow-controls" id="growControls"></div></div></div>
+ <div class="panel"><div class="panel-title"><span>DAILY ACTION</span><small id="actionCount">行動 4 / 4</small></div><div class="action-grid">
+ <button data-action="talk"><b>会話する</b><small>好感度・信用度</small></button><button data-action="gift"><b>贈り物</b><small>お金を使って距離を縮める</small></button><button data-action="work"><b>仕事をする</b><small>能力で報酬が変化</small></button><button data-action="train"><b>鍛錬する</b><small>経験値・成長ポイント</small></button><button data-action="date"><b>一緒に出かける</b><small>関係性イベント</small></button><button data-action="battle"><b>模擬戦</b><small>戦闘ステータスを試す</small></button></div><div class="action-result" id="actionResult">行動を選択してください。1日に4回まで行動できます。</div><button id="nextDay" class="primary">一日を終える　→</button></div>
+</section>
+<section class="lower-grid"><div class="panel"><div class="panel-title"><span>FIELD LOG</span><small>EVENT / SYSTEM</small></div><div id="log" class="log"></div></div><div class="panel"><div class="panel-title"><span>RELATIONSHIP DATA</span><small>HIDDEN PARAMETERS</small></div><div class="rel-list"><div><span>依存度</span><b id="dependence">0</b></div><div><span>対等意識</span><b id="equality">0</b></div><div><span>過去への向き合い</span><b id="past">0</b></div><div><span>戦闘評価</span><b id="combatScore">0</b></div></div><p class="hint">※数値は会話やイベントの発生条件に影響します。</p><button id="ngpBtn" class="secondary">強くてニューゲーム</button></div></section>
+</main><footer>BLUE//HEART <span>DEVELOPMENT BUILD 0.1.0</span></footer>
+</div><div id="modal" class="modal hidden"><div class="modal-card"><button id="closeModal" class="close">×</button><div class="eyebrow">SYSTEM MESSAGE</div><h2 id="modalTitle"></h2><p id="modalText"></p><div id="modalChoices" class="modal-choices"></div></div></div>
+<script src="game.js"></script></body></html>
